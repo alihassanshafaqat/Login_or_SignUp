@@ -2,4 +2,20 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+    <!-- Vibrant gradient palette -->
+    <color name="vivid_purple">#4A00E0</color>
+    <color name="electric_violet">#8E2DE2</color>
+    <color name="hot_pink">#FF0080</color>
+    <color name="electric_blue">#0061FF</color>
+    <color name="neon_teal">#06D6A0</color>
+    <color name="bright_orange">#FF6B35</color>
+
+    <!-- UI colors -->
+    <color name="glass_white">#33FFFFFF</color>
+    <color name="text_hint">#80FFFFFF</color>
+    <color name="text_label">#EEFFFFFF</color>
+    <color name="accent_yellow">#FFFDE0</color>
+    <color name="success_green">#A8FFD0</color>
+    <color name="error_pink">#FFD6E7</color>
 </resources>
